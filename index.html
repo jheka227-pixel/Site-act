@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ACTMAP — Videomapping Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="logo">ACTMAP</div>
+      <nav class="site-nav">
+        <a href="#studio">Studio</a>
+        <a href="#showreel">Showreel</a>
+        <a href="#experimente">Experimente</a>
+        <a href="#proiecte">Proiecte</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="ghost-button">Brief rapid</button>
+    </header>
+
+    <main>
+      <section class="hero" id="studio">
+        <div class="hero-content">
+          <p class="eyebrow">Videomapping & storytelling imersiv</p>
+          <h1>
+            Transformăm arhitectura în scenă.
+            <span>Experiențe 3D care pulsează cu publicul.</span>
+          </h1>
+          <p class="lead">
+            ACTMAP este studio-ul care compune momente cinematice pentru
+            clădiri, branduri și festivaluri. Ne place minimalismul, dar
+            controlăm lumina cu precizie maximă.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button">Programează o sesiune</button>
+            <button class="text-button">Vezi showreel</button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <span>120+</span>
+              <small>proiecții mapate</small>
+            </div>
+            <div>
+              <span>18</span>
+              <small>țări atinse</small>
+            </div>
+            <div>
+              <span>24h</span>
+              <small>concept → execuție</small>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <canvas id="mapping-canvas" aria-hidden="true"></canvas>
+          <div class="hero-card">
+            <p>Live mapping control</p>
+            <h3>Structuri reactive</h3>
+            <span>Click oriunde pentru un burst de lumină</span>
+            <label class="range-control">
+              Intensitate
+              <input type="range" min="0" max="100" value="65" />
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section class="showreel" id="showreel">
+        <div class="section-head">
+          <h2>Showreel eveniment ACTMAP</h2>
+          <p>
+            Un moment integral din experiența video mapping. Apasă play pentru
+            a vedea energia live.
+          </p>
+        </div>
+        <div class="video-shell" data-video="L6QqJKvsN6o">
+          <button class="play-button" type="button">
+            <span></span>
+            Rulează showreel
+          </button>
+          <div class="video-placeholder">
+            <p>Video ready · Youtube / L6QqJKvsN6o</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="pillars" id="experimente">
+        <div class="section-head">
+          <h2>Experimente interactive</h2>
+          <p>
+            Construim scenografii digitale și mecanici reactive pentru
+            suprafețe neobișnuite. Setează vibe-ul în timp real.
+          </p>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar">
+            <h3>Tracking în timp real</h3>
+            <p>
+              Combinație de senzori, lidar și camera mapping pentru
+              proiecții care se mișcă odată cu publicul.
+            </p>
+          </article>
+          <article class="pillar">
+            <h3>Audio reactiv</h3>
+            <p>
+              Lumi construite pe beat. Frecvențele devin geometrie și
+              intensitate.
+            </p>
+          </article>
+          <article class="pillar">
+            <h3>Instalații modulare</h3>
+            <p>
+              Combinăm panouri, oglinzi și mesh-uri pentru suprafețe
+              neașteptate.
+            </p>
+          </article>
+        </div>
+        <div class="lab-controls">
+          <button class="chip" data-theme="neo">Neo glow</button>
+          <button class="chip" data-theme="warm">Warm beam</button>
+          <button class="chip" data-theme="deep">Deep night</button>
+        </div>
+      </section>
+
+      <section class="showcase" id="proiecte">
+        <div class="section-head">
+          <h2>Proiecte care respiră lumină</h2>
+          <p>
+            Curate pentru branduri, instituții culturale și spații publice.
+            Fiecare proiect începe cu o poveste care se vede.
+          </p>
+        </div>
+        <div class="showcase-grid">
+          <div class="showcase-card" data-intensity="0.4">
+            <div class="card-label">Festival</div>
+            <h3>Synapse Cathedral</h3>
+            <p>Arhitectură gotică transformată în rețea digitală.</p>
+          </div>
+          <div class="showcase-card" data-intensity="0.7">
+            <div class="card-label">Brand</div>
+            <h3>Pulse of Motion</h3>
+            <p>Fațadă din sticlă care pulsează cu lansarea unui EV.</p>
+          </div>
+          <div class="showcase-card" data-intensity="0.6">
+            <div class="card-label">Oraș</div>
+            <h3>City Bloom</h3>
+            <p>Harta orașului proiectată pe poduri și clădiri-cheie.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="process">
+        <div class="section-head">
+          <h2>Flow-ul ACTMAP</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-step">
+            <span>01</span>
+            <h4>Scanare & concept</h4>
+            <p>Modelare 3D, story beats și design de lumină.</p>
+          </div>
+          <div class="timeline-step">
+            <span>02</span>
+            <h4>Simulare & prototip</h4>
+            <p>Previzualizări în motor real-time și iterări rapide.</p>
+          </div>
+          <div class="timeline-step">
+            <span>03</span>
+            <h4>Execuție live</h4>
+            <p>Regie, sincronizare audio și control în timp real.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="contact">
+        <div>
+          <h2>Hai să construim următorul moment iconic.</h2>
+          <p>
+            Trimite-ne obiectivul, spațiul și timing-ul. Venim cu povestea,
+            mapping-ul și echipa completă.
+          </p>
+        </div>
+        <button class="primary-button">Trimite brief</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>ACTMAP</strong>
+        <p>Studio de videomapping & experiențe imersive.</p>
+      </div>
+      <div>
+        <p>contact@actmap.md</p>
+        <p>+373 68 000 000</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
